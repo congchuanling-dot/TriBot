@@ -1,4 +1,4 @@
-package com.example.myapplication;
+package com.believe.tribot;
 
 import android.os.Bundle;
 
