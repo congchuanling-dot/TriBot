@@ -1,3 +1,32 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">TriBot</string>
+
+    <!-- Status -->
+    <string name="device_status">设备状态</string>
+    <string name="online">在线</string>
+    <string name="offline">离线</string>
+    <string name="battery">电量</string>
+    <string name="temperature">温度</string>
+
+    <!-- BLE -->
+    <string name="scan_connect">扫描连接</string>
+    <string name="disconnect">断开</string>
+    <string name="status_idle">未连接</string>
+    <string name="status_scanning">扫描中…</string>
+    <string name="status_connected">已连接: %s</string>
+
+    <!-- Controls -->
+    <string name="forward">前进</string>
+    <string name="backward">后退</string>
+    <string name="left">左转</string>
+    <string name="right">右转</string>
+    <string name="stop">停止</string>
+    <string name="deploy">部 署 控 制</string>
+
+    <!-- Guide -->
+    <string name="guide">使用教程</string>
+    <string name="emergency">应急指南</string>
+
+    <!-- AI -->
+    <string name="ai_analysis">AI 分析</string>
 </resources>
